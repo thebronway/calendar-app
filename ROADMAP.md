@@ -9,6 +9,11 @@ This document tracks planned improvements, enhancements, and technical debt for 
 ## Release Roadmap
 
 ### Release v1.2.3: iCal updates
+- App Rebrand
+- Logo Refresh
+- Folder Setup Refresh
+
+### Release v1.2.4: iCal updates
 - Key Modal Categories and Activites
   - Duplicate Names are allowed (bad for URL ID)
   - Update URL IDs to have cat- or act- in front of ID.
@@ -18,10 +23,10 @@ This document tracks planned improvements, enhancements, and technical debt for 
 - **Cross-Year Event Preservation:** Prevent historical events from disappearing when categories or activities are deleted or modified in later year setups.
 - **Continuous Rolling Timeline Feeds:** Maintain multi-year calendar subscriptions without requiring manual annual URL renewals.
 
-### Release v1.2.4: 
+### Release v1.2.5: 
 - Events prep
 
-### Release v1.2.5: Events (WIP)
+### Release v1.2.6: Events (WIP)
 - Every day can have an event (max 1 per day or maybe 2?)
 - Events span multiple days
 - If an two days have the same event listed, then it should be one event
@@ -37,11 +42,8 @@ This document tracks planned improvements, enhancements, and technical debt for 
   - #e67e22, #2980b9, #27ae60, #8e44ad, #e74c3c are my ideas but open to suggestions
   - Ideas for having up to 2 categories on one day? (Like for work in the am / vacation in the pm)
 
-### Release v1.2.6: 
-- Clean up components Folder
-
 ### Release v1.2.7: 
-- Add Compose FIle
+- Clean up components Folder
 
 ### Release v1.2.8: Stats
 - Stats page should open up dedicated stats page /stats
