@@ -12,5 +12,8 @@ package-lock.json
 
 # Data
 data/
+data-demo/
+data-dev/
 test_data/
 .prompt
+docker-compose.yml

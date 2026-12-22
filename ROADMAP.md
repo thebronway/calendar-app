@@ -8,12 +8,34 @@ This document tracks planned improvements, enhancements, and technical debt for 
 
 ## Release Roadmap
 
-### Release v1.2.3: iCal updates
+### Release v1.2.3
 - App Rebrand
+  - Calendar-App to WhereNext Calendar
+    - Use a combo of:
+      - WhereNext
+      - WhereNext Calendar
+      - WhereNextCal
 - Logo Refresh
+  - favicon
 - Folder Setup Refresh
 
-### Release v1.2.4: iCal updates
+### Release v1.2.4
+- Updated primary colors (color code : color in the icon)
+  - 1e293b background
+  - 475569 border
+  - 253246 compass dial
+  - 059669 green header and north compass
+  - 04704f secondary green accent
+
+### Release v1.2.5: 
+- Clean up components Folder
+
+### Release v1.2.6: Stats
+- Stats page should open up dedicated stats page /stats
+- Show cool stats all time, yoy or just for the that year
+- Generate end of year snapshots and lifelime snapshots
+
+### Release v1.2.7: iCal updates
 - Key Modal Categories and Activites
   - Duplicate Names are allowed (bad for URL ID)
   - Update URL IDs to have cat- or act- in front of ID.
@@ -23,10 +45,10 @@ This document tracks planned improvements, enhancements, and technical debt for 
 - **Cross-Year Event Preservation:** Prevent historical events from disappearing when categories or activities are deleted or modified in later year setups.
 - **Continuous Rolling Timeline Feeds:** Maintain multi-year calendar subscriptions without requiring manual annual URL renewals.
 
-### Release v1.2.5: 
+### Release v1.2.8: 
 - Events prep
 
-### Release v1.2.6: Events (WIP)
+### Release v1.2.9: Events (WIP)
 - Every day can have an event (max 1 per day or maybe 2?)
 - Events span multiple days
 - If an two days have the same event listed, then it should be one event
@@ -41,17 +63,6 @@ This document tracks planned improvements, enhancements, and technical debt for 
 - New flat deafult colors plus Custom Color picker addtional option category customization in key 
   - #e67e22, #2980b9, #27ae60, #8e44ad, #e74c3c are my ideas but open to suggestions
   - Ideas for having up to 2 categories on one day? (Like for work in the am / vacation in the pm)
-
-### Release v1.2.7: 
-- Clean up components Folder
-
-### Release v1.2.8: Stats
-- Stats page should open up dedicated stats page /stats
-- Show cool stats all time, yoy or just for the that year
-- Generate end of year snapshots and lifelime snapshots
-
-### Release v1.2.9: 
--
 
 ### Release v1.3.0: Enterprise Single Sign-On (SSO / OIDC)
 - **Federated Authentication Handshake:** Integrate standard OpenID Connect protocol options to offload identity verification to modern identity providers (e.g., Authentik, Keycloak).

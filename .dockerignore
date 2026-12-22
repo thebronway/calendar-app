@@ -21,3 +21,7 @@ screenshots/
 !CHANGELOG.md
 !docs/USER_GUIDE.md
 .prompt
+# Data (lives in the project root, never in the image)
+data/
+data-demo/
+data-dev/
